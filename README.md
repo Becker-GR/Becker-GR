@@ -1,5 +1,5 @@
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,100:e95076&height=200&section=header&text=Becker-GR&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:7c3aed&height=200&section=header&text=Becker-GR&fontSize=50&fontColor=ffffff" width="100%"/>
 
 <div align="center">
 
